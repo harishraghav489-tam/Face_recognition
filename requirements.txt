@@ -1,0 +1,5 @@
+opencv-python
+numpy
+onnxruntime
+insightface
+ultralytics

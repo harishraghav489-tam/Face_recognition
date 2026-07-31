@@ -1,0 +1,40 @@
+# ==========================================
+# GITIGNORE FOR FACIAL RECOGNITION PLATFORM
+# ==========================================
+
+# 1. Virtual Environments & IDE Configs
+.venv/
+venv/
+ENV/
+env/
+.idea/
+.vscode/
+
+# 2. Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# 3. SQLite Database Files & Logs (Ignore registered face database)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+database/*.db
+database/*.sqlite
+logs/
+*.log
+
+# 4. Binary Disk Vector Embeddings (Ignore registered face folders)
+database/embeddings/*
+!database/embeddings/.gitkeep
+
+# 5. Large Model Weights (Ignore large ONNX & PyTorch binaries)
+models/*.onnx
+*.pt
+
+# 6. Temporary Test & Scratch Files
+scratch/
+test_*.py

@@ -1,0 +1,4 @@
+# Keep empty directory structure in git
+!.gitkeep
+# Ignore large binary ONNX model file
+*.onnx
